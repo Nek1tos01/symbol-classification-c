@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="294" viewBox="0 0 912 294" role="img" aria-labelledby="title description">
+  <title id="title">Точность классификации цифр на подвыборке MNIST</title>
+  <desc id="description">За 20 эпох точность на 2 000 обучающих примерах выросла с 90,7 до 100 %, на 500 проверочных с 86,8 до 91,4 %.</desc>
+  <rect x="0" y="0" width="912" height="294" rx="14" fill="#f7fafc"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#405267" font-size="15">
+    <text x="72" y="28" fill="#0c253f" font-size="17" font-weight="bold">Доля верных ответов</text>
+    <path d="M72 47H747" stroke="#d7e1e9"/>
+    <text x="60" y="52" text-anchor="end">100%</text>
+    <path d="M72 112H747" stroke="#d7e1e9"/>
+    <text x="60" y="117" text-anchor="end">95%</text>
+    <path d="M72 177H747" stroke="#d7e1e9"/>
+    <text x="60" y="182" text-anchor="end">90%</text>
+    <path d="M72 242H747" stroke="#d7e1e9"/>
+    <text x="60" y="247" text-anchor="end">85%</text>
+    <text x="72" y="268" text-anchor="middle">1</text>
+    <text x="213.6" y="268" text-anchor="middle">5</text>
+    <text x="390.6" y="268" text-anchor="middle">10</text>
+    <text x="567.6" y="268" text-anchor="middle">15</text>
+    <text x="744.6" y="268" text-anchor="middle">20</text>
+    <text x="765" y="268">Эпоха</text>
+    <g fill="#3458B7">
+      <polyline stroke="#3458B7" stroke-width="3" stroke-linejoin="round" fill="none" stroke-dasharray="9 3" points="72,167.9 107.4,130.2 142.8,112 178.2,94.4 213.6,80.1 249,68.4 284.4,61.9 319.8,54.1 355.2,51.5 390.6,49.6 426,48.9 461.4,47.6 496.8,47 532.2,47 567.6,47 603,47 638.4,47 673.8,47 709.2,47 744.6,47"/>
+      <circle cx="72" cy="167.9" r="4.3"/>
+      <circle cx="390.6" cy="49.6" r="4.3"/>
+      <circle cx="744.6" cy="47" r="4.3"/>
+      <text x="765" y="45">Обучение</text>
+      <text x="765" y="67" font-size="18" font-weight="bold">100 %</text>
+    </g>
+    <g fill="#006e60">
+      <polyline stroke="#006e60" stroke-width="3" stroke-linejoin="round" fill="none" points="72,218.6 107.4,197.8 142.8,197.8 178.2,184.8 213.6,184.8 249,177 284.4,169.2 319.8,166.6 355.2,161.4 390.6,156.2 426,153.6 461.4,158.8 496.8,161.4 532.2,158.8 567.6,161.4 603,161.4 638.4,161.4 673.8,161.4 709.2,161.4 744.6,158.8"/>
+      <circle cx="72" cy="218.6" r="4.3"/>
+      <circle cx="390.6" cy="156.2" r="4.3"/>
+      <circle cx="744.6" cy="158.8" r="4.3"/>
+      <text x="765" y="156.8">Проверка</text>
+      <text x="765" y="178.8" font-size="18" font-weight="bold">91,4 %</text>
+    </g>
+  </g>
+</svg>
